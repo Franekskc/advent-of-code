@@ -5,7 +5,7 @@
 | :---: | :--- | :---: | :---: |
 | 01 | [Secret Entrance](https://adventofcode.com/2025/day/1) |🌟|🌟|
 | 02 | [Gift Shop](https://adventofcode.com/2025/day/2) |🌟|🌟|
-| 03 | [TBD](https://adventofcode.com/2025/day/3) |  |  |
+| 03 | [Lobby ](https://adventofcode.com/2025/day/3) |🌟|🌟|
 | 04 | [TBD](https://adventofcode.com/2025/day/4) |  |  |
 | 05 | [TBD](https://adventofcode.com/2025/day/5) |  |  |
 | 06 | [TBD](https://adventofcode.com/2025/day/6) |  |  |
