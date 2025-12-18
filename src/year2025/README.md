@@ -4,7 +4,7 @@
 | Day | Puzzle Name | Part 1 | Part 2 |
 | :---: | :--- | :---: | :---: |
 | 01 | [Secret Entrance](https://adventofcode.com/2025/day/1) |🌟|🌟|
-| 02 | [TBD](https://adventofcode.com/2025/day/2) |  |  |
+| 02 | [Gift Shop](https://adventofcode.com/2025/day/2) |🌟|🌟|
 | 03 | [TBD](https://adventofcode.com/2025/day/3) |  |  |
 | 04 | [TBD](https://adventofcode.com/2025/day/4) |  |  |
 | 05 | [TBD](https://adventofcode.com/2025/day/5) |  |  |
