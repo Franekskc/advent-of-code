@@ -5,16 +5,12 @@ def find_invalid(start: str, end: str):
     invalids = []
     for num in range(int(start), int(end) + 1):
         num_str = str(num)
-        max_pattern_len = len(num_str) // 2
-        for pattern_len in range(1, max_pattern_len + 1):
-            if len(num_str) % pattern_len != 0:
-                continue
-            for i in range(pattern_len, len(num_str)-pattern_len+1, pattern_len):
-                if num_str[i-pattern_len:i] != num_str[i:i+pattern_len]:
-                    break
-            else:
-                invalids.append(num)
-                break
+        if len(num_str) % 2 == 1:
+            continue
+        left = num_str[: len(num_str) // 2]
+        right = num_str[len(num_str) // 2 :]
+        if left == right:
+            invalids.append(num)
     return invalids
 
 
