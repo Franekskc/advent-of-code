@@ -29,10 +29,11 @@ def main(program: str):
     return distance
 
 
-with open(Path(__file__).parent / "data.txt") as f:
-    program = f.read()
+if __name__ == "__main__":
+    with open(Path(__file__).parent / "data.txt") as f:
+        program = f.read()
 
-print(main(program))
+    print(main(program))
 
 #############################################
 
